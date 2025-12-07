@@ -7,46 +7,46 @@ export default function Home() {
   const whatsappUrl = `https://wa.me/573173503132?text=${whatsappMessage}`;
 
   return (
-    <div className="min-h-screen bg-gray-900 flex items-center justify-center p-4 sm:p-8 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-orange-100 to-orange-200 flex items-center justify-center p-4 sm:p-8 relative overflow-hidden">
       <div className="max-w-2xl w-full relative z-10">
-        <div className="bg-gray-800/90 border-2 border-red-600 rounded-3xl shadow-2xl shadow-red-900/50 p-8 sm:p-12 md:p-16">
+        <div className="bg-white/95 border-2 border-orange-400 rounded-3xl shadow-2xl shadow-orange-300/50 p-8 sm:p-12 md:p-16">
           {/* Header */}
           <div className="text-center mb-10">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-red-600 mb-4 tracking-tight" style={{ fontFamily: 'var(--font-playfair)' }}>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold bg-gradient-to-r from-orange-500 to-orange-600 bg-clip-text text-transparent mb-4 tracking-tight" style={{ fontFamily: 'var(--font-playfair)' }}>
               Mi amor
             </h1>
-            <div className="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto mb-6"></div>
           </div>
 
           {/* Main Content */}
           <div className="space-y-8 mb-10">
-            <p className="text-xl sm:text-2xl text-gray-100 leading-relaxed text-center font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
+            <p className="text-xl sm:text-2xl text-gray-800 leading-relaxed text-center font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
               Te invito a cocinar juntos
             </p>
 
-            <div className="bg-red-950/20 border-2 border-red-800/50 rounded-2xl p-6 sm:p-8">
+            <div className="bg-gradient-to-br from-orange-50 to-orange-100/50 border-2 border-orange-300 rounded-2xl p-6 sm:p-8">
               <div className="space-y-6 text-center">
                 <div>
-                  <p className="text-3xl sm:text-4xl font-bold text-red-600 mb-2" style={{ fontFamily: 'var(--font-playfair)' }}>
+                  <p className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-orange-500 to-orange-600 bg-clip-text text-transparent mb-2" style={{ fontFamily: 'var(--font-playfair)' }}>
                     7 de Diciembre, 2025
                   </p>
-                  <p className="text-xl sm:text-2xl text-gray-100 font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
+                  <p className="text-xl sm:text-2xl text-gray-800 font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
                     A la 1:00 PM
                   </p>
                 </div>
                 
-                <div className="w-20 h-1 bg-red-600 mx-auto my-6"></div>
+                <div className="w-20 h-1 bg-gradient-to-r from-orange-400 to-orange-600 mx-auto my-6"></div>
                 
                 <div className="space-y-4 text-left">
-                  <p className="text-base sm:text-lg text-gray-200 leading-relaxed font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
+                  <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
                     Mi vida, es nuestro segundo 7 de diciembre juntos y debemos celebrarlo. Este día es especial porque representa otro año de nuestra historia, de nuestros momentos, de nuestro amor creciendo día a día.
                   </p>
                   
-                  <p className="text-base sm:text-lg text-gray-200 leading-relaxed font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
+                  <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-bold" style={{ fontFamily: 'var(--font-cormorant)' }}>
                     Quiero que pasemos este día amándonos y siendo felices como siempre. No hay nada que me haga más feliz que compartir contigo, especialmente cuando cocinamos juntos. Hay algo mágico en preparar algo rico para el almuerzo mientras nos reímos, hablamos y disfrutamos de nuestra compañía.
                   </p>
                   
-                  <p className="text-base sm:text-lg text-gray-200 leading-relaxed font-bold pt-2" style={{ fontFamily: 'var(--font-cormorant)' }}>
+                  <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-bold pt-2" style={{ fontFamily: 'var(--font-cormorant)' }}>
                     Te recogeré a la 1pm y juntos haremos de este día algo inolvidable. Estoy ansioso por verte, por abrazarte y por crear juntos algo delicioso mientras celebramos nuestro amor.
                   </p>
                 </div>
@@ -59,7 +59,7 @@ export default function Home() {
                 href="https://www.instagram.com/reel/DNTWiQauj7q/?igsh=MWNxaDByejJrdjhhMA=="
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-red-600 hover:text-red-500 transition-colors text-base sm:text-lg font-bold underline underline-offset-4"
+                className="inline-flex items-center gap-2 text-orange-600 hover:text-orange-500 transition-colors text-base sm:text-lg font-bold underline underline-offset-4"
                 style={{ fontFamily: 'var(--font-cormorant)' }}
               >
                 <svg
@@ -76,7 +76,7 @@ export default function Home() {
 
             {/* Image */}
             <div className="mb-10 flex justify-center">
-              <div className="relative w-full max-w-xs aspect-square rounded-2xl overflow-hidden border-2 border-red-600/50 shadow-lg">
+              <div className="relative w-full max-w-xs aspect-square rounded-2xl overflow-hidden border-2 border-orange-400/50 shadow-lg">
                 <Image
                   src="/plato.jpeg"
                   alt="Plato delicioso"
@@ -95,7 +95,7 @@ export default function Home() {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-red-600 hover:bg-red-700 text-white font-bold text-xl sm:text-2xl px-10 sm:px-14 py-5 sm:py-6 rounded-full shadow-lg shadow-red-900/50 hover:shadow-xl hover:shadow-red-900/70 transition-all duration-300 transform hover:scale-105 active:scale-95 border-2 border-red-500"
+              className="inline-block bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-bold text-xl sm:text-2xl px-10 sm:px-14 py-5 sm:py-6 rounded-full shadow-lg shadow-orange-300/50 hover:shadow-xl hover:shadow-orange-400/70 transition-all duration-300 transform hover:scale-105 active:scale-95 border-2 border-orange-400"
               style={{ fontFamily: 'var(--font-playfair)' }}
             >
               Acepto mi amor
